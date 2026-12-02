@@ -11,6 +11,10 @@
 <style>
 html{scroll-behavior:smooth}
 body{margin:0}
+#about{flex-direction:row!important;align-items:center;gap:32px!important}
+#about>img{flex:0 0 220px;align-self:flex-start}
+.about-copy{display:flex;flex-direction:column;gap:16px;flex:1;min-width:0}
+@media(max-width:700px){#about{flex-direction:column!important;align-items:flex-start;gap:22px!important}#about>img{flex:none;width:180px!important}}
 .project-role{margin:0;font-size:15px;line-height:1.6;color:#4a4a52}
 .project-role strong{display:block;color:#27233e;font-size:14px;margin-bottom:3px}
 .project-system summary,.app-architecture summary{cursor:pointer;font-size:14px;font-weight:600;line-height:1.5;min-height:28px;align-content:center}
@@ -119,10 +123,12 @@ a:hover{opacity:0.72}
 <!-- FEATURED + ABOUT -->
 <div id="about" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: clamp(24px, 3.5vw, 36px); background: #FFFFFF; border-radius: 28px;margin-bottom:16px">
 <img src="ayush-portrait.png" alt="Ayush Verma outdoors" width="1200" height="1310" loading="lazy" decoding="async" style="display:block;width:220px;max-width:100%;height:auto;border-radius:20px"/>
+<div class="about-copy">
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">About me</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4A4A52">I enjoy figuring out how the pieces of an application fit together, from the API and database to the experience on screen. My projects span AI-assisted job searches, interactive games, and publishing tools. At UT Arlington, I also contribute to research analyzing decades of precipitation data with Python.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4A4A52">Outside of coding, I enjoy playing chess and cricket, and unwinding with a good movie.</p>
 <div style="margin-top: auto; font-size: 14px; color: #4A4A52">M.S. Computer Science · Arlington, TX</div>
+</div>
 </div><h2 class="section-title">Featured projects</h2><div id="work" style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px">
 <div style="flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 32px; padding: clamp(24px, 3.5vw, 40px); background: #111114; color: #F4F4F0; border-radius: 28px">
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
