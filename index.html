@@ -3,6 +3,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
+<meta name="color-scheme" content="light dark"/>
+<script src="theme.js"></script>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Ayush Verma | Software Engineer</title>
 <meta content="Portfolio of Ayush Verma, software engineer building AI products. M.S. in Computer Science, University of Texas at Arlington." name="description"/>
@@ -15,10 +17,10 @@ body{margin:0}
 #about>img{flex:0 0 220px;align-self:flex-start}
 .about-copy{display:flex;flex-direction:column;gap:16px;flex:1;min-width:0}
 @media(max-width:700px){#about{flex-direction:column!important;align-items:flex-start;gap:22px!important}#about>img{flex:none;width:180px!important}}
-.project-role{margin:0;font-size:15px;line-height:1.6;color:#4a4a52}
+.project-role{margin:0;font-size:15px;line-height:1.6;color:var(--muted)}
 .project-role strong{display:block;color:#27233e;font-size:14px;margin-bottom:3px}
 .project-system summary,.app-architecture summary{cursor:pointer;font-size:14px;font-weight:600;line-height:1.5;min-height:28px;align-content:center}
-.project-system summary{color:#4338ca}
+.project-system summary{color:var(--accent)}
 .project-system summary:focus-visible,.app-architecture summary:focus-visible{outline:3px solid #a5b4fc;outline-offset:4px;border-radius:4px}
 .architecture-content{padding-top:16px}
 .app-architecture{flex-basis:100%!important;align-self:flex-start}
@@ -31,12 +33,12 @@ body{margin:0}
 @media(max-width:600px){.site-nav{width:100%;border-radius:20px!important;justify-content:center;gap:4px!important}.site-nav a{padding:0 10px!important;min-height:44px;display:inline-flex;align-items:center}#contact{gap:20px!important}#contact h2{font-size:clamp(30px,8vw,40px)!important}.contact-links{width:100%}.contact-links>a{padding:12px 16px!important}#contact .contact-form{flex-basis:100%}h1{font-size:clamp(36px,9vw,54px)!important;line-height:1.08!important}.architecture-branches{gap:8px}.architecture-node{overflow-wrap:anywhere}}
 .project-image{display:block;width:100%;height:auto;border-radius:18px}
 .project-system{padding:18px;background:#f5f4fc;border:1px solid #e5e1f6;border-radius:16px}
-.project-system h4{margin:0 0 12px;font-size:14px;color:#4338ca}
+.project-system h4{margin:0 0 12px;font-size:14px;color:var(--accent)}
 .system-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:0}
-.system-flow li{min-width:0;padding:10px;background:white;border:1px solid #e5e1f6;border-radius:10px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+.system-flow li{min-width:0;padding:10px;background:var(--surface);border:1px solid #e5e1f6;border-radius:10px;font-size:13px;line-height:1.45;overflow-wrap:anywhere}
 .system-flow strong{display:block;color:#27233e;font-size:14px;margin-bottom:4px}
 .system-flow span{color:#5b566d}
-.project-notes{margin:14px 0 0;padding-left:18px;color:#4a4a52;font-size:14px;line-height:1.6}
+.project-notes{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.6}
 .project-notes li+li{margin-top:6px}
 .featured-notes{margin:0;padding-left:20px;color:#bdbdc6;font-size:15px;line-height:1.6}
 @media(max-width:480px){.system-flow{grid-template-columns:1fr}.project-system{padding:14px}}
@@ -54,11 +56,11 @@ body{margin:0}
 .architecture-branches .architecture-node{position:relative;padding:14px 12px}
 .architecture-branches .architecture-node:before{content:'';position:absolute;width:1px;height:16px;background:#776a9a;left:50%;top:-17px}
 @media(max-width:380px){.app-architecture{padding:16px}.architecture-branches{gap:8px}.architecture-node strong{font-size:14px}}
-.achievement-link{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:#4338CA}
+.achievement-link{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--accent)}
 a{color:inherit;text-decoration:none}
 a:hover{opacity:0.72}
 
-*{box-sizing:border-box} section, [id]{scroll-margin-top:24px} a,button{transition:transform .2s,opacity .2s} a:hover,button:hover{transform:translateY(-2px)} a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px} .section-title{font:800 28px 'Plus Jakarta Sans',sans-serif;margin:36px 0 16px} .diagram{background:#eeedf9;border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;min-height:110px;color:#3730a3;font-size:13px;font-weight:600} .diagram span{background:white;border:1px solid #d8d5f2;border-radius:10px;padding:10px} .diagram small{flex-basis:100%;text-align:center;font-weight:500} .timeline{border-left:2px solid #dedcf7;padding-left:22px;margin-left:8px}.timeline>div{position:relative}.timeline>div:before{content:'';position:absolute;left:-29px;top:26px;width:12px;height:12px;border-radius:50%;background:#4338ca;border:2px solid white} .contact-form{display:grid;gap:12px;flex:1 1 340px;min-width:0}.contact-form label{font-size:14px;font-weight:600}.contact-form input,.contact-form textarea{display:block;width:100%;padding:13px;border:1px solid #d8d5f2;border-radius:10px;font:inherit;margin-top:5px}.contact-form button{border:0;border-radius:999px;padding:15px;background:white;color:#312e81;font:600 15px Inter,sans-serif;cursor:pointer}.muted-link{font-size:13px;opacity:.75} @media(max-width:600px){.diagram{padding:12px}.section-title{font-size:24px} #contact{padding:24px!important}} @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+*{box-sizing:border-box} section, [id]{scroll-margin-top:24px} a,button{transition:transform .2s,opacity .2s} a:hover,button:hover{transform:translateY(-2px)} a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #a5b4fc;outline-offset:3px} .section-title{font:800 28px 'Plus Jakarta Sans',sans-serif;margin:36px 0 16px} .diagram{background:#eeedf9;border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;min-height:110px;color:#3730a3;font-size:13px;font-weight:600} .diagram span{background:var(--surface);border:1px solid #d8d5f2;border-radius:10px;padding:10px} .diagram small{flex-basis:100%;text-align:center;font-weight:500} .timeline{border-left:2px solid #dedcf7;padding-left:22px;margin-left:8px}.timeline>div{position:relative}.timeline>div:before{content:'';position:absolute;left:-29px;top:26px;width:12px;height:12px;border-radius:50%;background:#4338ca;border:2px solid white} .contact-form{display:grid;gap:12px;flex:1 1 340px;min-width:0}.contact-form label{font-size:14px;font-weight:600}.contact-form input,.contact-form textarea{display:block;width:100%;padding:13px;border:1px solid #d8d5f2;border-radius:10px;font:inherit;margin-top:5px}.contact-form button{border:0;border-radius:999px;padding:15px;background:var(--surface);color:#312e81;font:600 15px Inter,sans-serif;cursor:pointer}.muted-link{font-size:13px;opacity:.75} @media(max-width:600px){.diagram{padding:12px}.section-title{font-size:24px} #contact{padding:24px!important}} @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 #contact{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px 36px!important;padding:32px!important;align-items:start!important}
 #contact h2{font-size:clamp(28px,3.2vw,40px)!important;line-height:1.12!important;max-width:360px}
 #contact .contact-links{grid-column:1;grid-row:2;align-self:start}
@@ -70,35 +72,50 @@ a:hover{opacity:0.72}
 #contact .contact-form button{padding:12px;min-height:44px}
 @media(max-width:700px){#contact{grid-template-columns:minmax(0,1fr);padding:24px!important;gap:16px!important}#contact .contact-links,#contact .contact-form{grid-column:1;grid-row:auto}#contact h2{font-size:30px!important;max-width:100%}}
 @media(max-width:380px){#contact .contact-form{grid-template-columns:minmax(0,1fr)}}
+:root{--surface-muted:#f4f4f0;--surface:#fff;--text:#111114;--muted:#4a4a52;--accent:#4338ca;--border:#e6e6e0;--inverse-bg:#111114;--inverse-text:#f4f4f0;color-scheme:light}
+:root[data-theme="dark"]{--surface-muted:#101015;--surface:#1b1b24;--text:#f3f2fa;--muted:#bcb9cd;--accent:#b4a5ff;--border:#363341;--inverse-bg:#302950;--inverse-text:#fff;color-scheme:dark}
+body{background:var(--surface-muted);color:var(--text)}
+.theme-toggle{display:inline-flex;gap:7px;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid var(--border);border-radius:999px;background:var(--surface-muted);color:var(--text);font:600 14px Inter,system-ui,sans-serif;cursor:pointer}
+#theme-icon{font-size:20px;line-height:1}
+:root[data-theme="dark"] .project-system{background:#242032;border-color:#423958}
+:root[data-theme="dark"] .system-flow li{background:#1b1b24;border-color:#423958}
+:root[data-theme="dark"] .system-flow strong,:root[data-theme="dark"] .project-role strong{color:#eee9ff}
+:root[data-theme="dark"] .system-flow span,:root[data-theme="dark"] .project-notes,:root[data-theme="dark"] .project-role{color:var(--muted)}
+:root[data-theme="dark"] .timeline{border-color:#423958}
+:root[data-theme="dark"] .timeline>div:before{background:#a58bff;border-color:var(--surface)}
+.contact-form input,.contact-form textarea{background:var(--surface);color:var(--text);border-color:var(--border)}
+:root[data-theme="dark"] .contact-form button{background:#f1edff;color:#312e81}
+:root[data-theme="dark"] .contact-links>a{background:#f1edff!important;color:#21183d!important}
 </style>
 </head>
 <body>
-<div style="background: #F4F4F0; color: #111114; font-family: Inter, system-ui, sans-serif; min-height: 100%">
+<div style="background: var(--surface-muted); color: var(--text); font-family: Inter, system-ui, sans-serif; min-height: 100%">
 <div style="max-width: 1180px; margin: 0 auto; padding: 0 clamp(16px, 3vw, 32px) 40px">
 <!-- NAV -->
 <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 0">
 <div style="display: flex; align-items: center; gap: 12px">
-<div style="width: 40px; height: 40px; border-radius: 999px; background: #111114; color: #F4F4F0; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 16px">AV</div>
+<div style="width: 40px; height: 40px; border-radius: 999px; background: var(--inverse-bg); color: var(--inverse-text); display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 16px">AV</div>
 <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 18px">Ayush Verma</span>
 </div>
-<nav class="site-nav" aria-label="Main navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 6px; background: #FFFFFF; border-radius: 999px; font-size: 14px; font-weight: 500">
+<nav class="site-nav" aria-label="Main navigation" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; padding: 6px; background: var(--surface); border-radius: 999px; font-size: 14px; font-weight: 500">
 <a href="#work" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px">Work</a>
 <a href="#experience" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px">Experience</a>
 <a href="#stack" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 10px">Stack</a><a href="#research" style="padding:12px 10px">Research</a>
-<a href="#contact" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; background: #111114; color: #F4F4F0">Contact</a>
+<a href="#contact" style="min-height: 44px; display: inline-flex; align-items: center; padding: 0 16px; border-radius: 999px; background: var(--inverse-bg); color: var(--inverse-text)">Contact</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span aria-hidden="true" id="theme-icon">☾</span><span id="theme-label">Dark</span></button>
 </nav>
 </div>
 <!-- HERO -->
 <div style="padding: clamp(40px, 8vw, 96px) 0 clamp(32px, 5vw, 56px); display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
-<div style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 16px; background: #FFFFFF; border-radius: 999px; font-size: 14px; font-weight: 500">
+<div style="display: inline-flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px 16px; background: var(--surface); border-radius: 999px; font-size: 14px; font-weight: 500">
 <span style="width: 8px; height: 8px; border-radius: 999px; background: #1E9E5A"></span>
       Open to Software &amp; AI Engineering opportunities
     </div>
-<h1 style="margin: 0; max-width: 940px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: clamp(42px, 7.6vw, 92px); line-height: 1; letter-spacing: -0.035em">Software engineer building <span style="color:#4338CA">backend services and AI applications</span>.</h1>
-<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.6; color: #4A4A52">I'm Ayush, a software engineer with a master's in Computer Science from UT Arlington. I build backend services, AI applications, and data pipelines that turn ideas into working products.</p>
+<h1 style="margin: 0; max-width: 940px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: clamp(42px, 7.6vw, 92px); line-height: 1; letter-spacing: -0.035em">Software engineer building <span style="color:var(--accent)">backend services and AI applications</span>.</h1>
+<p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.6; color: var(--muted)">I'm Ayush, a software engineer with a master's in Computer Science from UT Arlington. I build backend services, AI applications, and data pipelines that turn ideas into working products.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#work" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #111114; color: #F4F4F0; font-weight: 600; font-size: 16px">See my work</a>
-<a href="Ayush_Verma_Resume.pdf" download="Ayush_Verma_Resume.pdf" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #FFFFFF; font-weight: 600; font-size: 16px">Download resume</a>
+<a href="#work" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: var(--inverse-bg); color: var(--inverse-text); font-weight: 600; font-size: 16px">See my work</a>
+<a href="Ayush_Verma_Resume.pdf" download="Ayush_Verma_Resume.pdf" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: var(--surface); font-weight: 600; font-size: 16px">Download resume</a>
 </div>
 <div class="profile-links" aria-label="Professional profiles">
 <a href="https://github.com/aayushv2003" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -107,30 +124,30 @@ a:hover{opacity:0.72}
 </div>
 <!-- NUMBERS -->
 <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px">
-<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: #FFFFFF; border-radius: 28px">
-<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #4338CA">1st</div>
-<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: #4A4A52">Place, UTA Datathon 2025</div>
+<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: var(--surface); border-radius: 28px">
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: var(--accent)">1st</div>
+<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: var(--muted)">Place, UTA Datathon 2025</div>
 </div>
-<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: #FFFFFF; border-radius: 28px">
-<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #4338CA">45 yrs</div>
-<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: #4A4A52">Of precipitation data analyzed across 61 geographic nodes</div>
+<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: var(--surface); border-radius: 28px">
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: var(--accent)">45 yrs</div>
+<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: var(--muted)">Of precipitation data analyzed across 61 geographic nodes</div>
 </div>
-<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: #FFFFFF; border-radius: 28px">
-<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: #4338CA">10+</div>
-<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: #4A4A52">RESTful API endpoints built with Node.js and Express.js</div>
+<div style="flex: 1 1 220px; min-width: 0; padding: 28px; background: var(--surface); border-radius: 28px">
+<div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.02em; color: var(--accent)">10+</div>
+<div style="margin-top: 6px; font-size: 15px; line-height: 1.5; color: var(--muted)">RESTful API endpoints built with Node.js and Express.js</div>
 </div>
 </div>
 <!-- FEATURED + ABOUT -->
-<div id="about" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: clamp(24px, 3.5vw, 36px); background: #FFFFFF; border-radius: 28px;margin-bottom:16px">
+<div id="about" style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: clamp(24px, 3.5vw, 36px); background: var(--surface); border-radius: 28px;margin-bottom:16px">
 <img src="ayush-portrait.png" alt="Ayush Verma outdoors" width="1200" height="1310" loading="lazy" decoding="async" style="display:block;width:220px;max-width:100%;height:auto;border-radius:20px"/>
 <div class="about-copy">
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">About me</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4A4A52">I enjoy figuring out how the pieces of an application fit together, from the API and database to the experience on screen. My projects span AI-assisted job searches, interactive games, and publishing tools. At UT Arlington, I also contribute to research analyzing decades of precipitation data with Python.</p>
-<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #4A4A52">Outside of coding, I enjoy playing chess and cricket, and unwinding with a good movie.</p>
-<div style="margin-top: auto; font-size: 14px; color: #4A4A52">M.S. Computer Science · Arlington, TX · Open to relocation within the U.S.</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--muted)">I enjoy figuring out how the pieces of an application fit together, from the API and database to the experience on screen. My projects span AI-assisted job searches, interactive games, and publishing tools. At UT Arlington, I also contribute to research analyzing decades of precipitation data with Python.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--muted)">Outside of coding, I enjoy playing chess and cricket, and unwinding with a good movie.</p>
+<div style="margin-top: auto; font-size: 14px; color: var(--muted)">M.S. Computer Science · Arlington, TX · Open to relocation within the U.S.</div>
 </div>
 </div><h2 class="section-title">Featured projects</h2><div id="work" style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px">
-<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 32px; padding: clamp(24px, 3.5vw, 40px); background: #111114; color: #F4F4F0; border-radius: 28px">
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-wrap: wrap; gap: 32px; padding: clamp(24px, 3.5vw, 40px); background: var(--inverse-bg); color: var(--inverse-text); border-radius: 28px">
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <span style="align-self: flex-start; padding: 5px 12px; border-radius: 999px; background: rgba(244,244,240,0.12); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 500">FEATURED PROJECT</span>
 <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: clamp(28px, 3.6vw, 40px); line-height: 1.08; letter-spacing: -0.02em">ApplyMate AI</h2>
@@ -165,163 +182,163 @@ a:hover{opacity:0.72}
 </div>
 <!-- PROJECTS -->
 <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px">
-<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #FFFFFF; border-radius: 28px">
-<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: #4338CA">01 · HACKUTD 2026 · HONORABLE MENTION</span>
+<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--surface); border-radius: 28px">
+<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: var(--accent)">01 · HACKUTD 2026 · HONORABLE MENTION</span>
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Nessotron Bank</h3><img class="project-image" src="Nessotron.png" alt="Nessotron Bank virtual bank with financial learning and planning tools" width="1671" height="941" loading="lazy" decoding="async"/>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A52">A team-built financial-wellness game connecting a pixel-art bank to two specialized AI agents. Finny handles planning and home-design exploration; Max teaches finance through MoneyVerse. </p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">A team-built financial-wellness game connecting a pixel-art bank to two specialized AI agents. Finny handles planning and home-design exploration; Max teaches finance through MoneyVerse. </p>
 <p class="project-role"><strong>My contribution</strong> I helped integrate the application components and build API routes connecting the experiences.</p>
 <details class="project-system" aria-label="Nessotron architecture"><summary>Architecture &amp; implementation</summary><div class="architecture-content"><ol class="system-flow"><li><strong>Phaser.js</strong><span>Virtual bank &amp; dialogue interface</span></li><li><strong>Node.js</strong><span>API requests &amp; conversation routing</span></li><li><strong>AI &amp; 3D</strong><span>Nemotron agents; Claude + Three.js house design</span></li></ol><ul class="project-notes"><li>Specialized prompts and conversation history give each agent a distinct purpose.</li><li>Structured JSON actions connect conversations to the House Designer and MoneyVerse experiences.</li></ul></div></details>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px">
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">LLM agents</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">NVIDIA Nemotron</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Phaser.js</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Three.js</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">LLM agents</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">NVIDIA Nemotron</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Phaser.js</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Three.js</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="https://devpost.com/software/tba-z4kd2y" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">Devpost →</a>
 <a href="https://github.com/hashwt/nessotron/" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">GitHub →</a>
 </div>
 </div>
-<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #FFFFFF; border-radius: 28px">
-<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: #4338CA">02 · HACKUTA '26 · HACKATHON</span>
+<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--surface); border-radius: 28px">
+<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: var(--accent)">02 · HACKUTA '26 · HACKATHON</span>
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">The Odyssey Voyage</h3><img class="project-image" src="Odyssey.jpeg" alt="The Odyssey Voyage pixel-art game showing a ship and narrator dialogue" width="1600" height="909" loading="lazy" decoding="async"/>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A52">A team-built browser adventure with connected tile maps, sailing, and turn-based and real-time combat. Phaser scenes coordinate exploration and battles, while shared state keeps progression and voiced story cues consistent across locations.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">A team-built browser adventure with connected tile maps, sailing, and turn-based and real-time combat. Phaser scenes coordinate exploration and battles, while shared state keeps progression and voiced story cues consistent across locations.</p>
 <p class="project-role"><strong>My contribution</strong> I helped integrate the game with its supporting services and build API routes.</p>
 <details class="project-system" aria-label="Odyssey architecture"><summary>Architecture &amp; implementation</summary><div class="architecture-content"><ol class="system-flow"><li><strong>Map pipeline</strong><span>Python tools generate Tiled JSON &amp; collision data</span></li><li><strong>Phaser scenes</strong><span>Exploration, battles &amp; real-time fights</span></li><li><strong>Shared state</strong><span>Progression, inventory &amp; story triggers</span></li></ol><ul class="project-notes"><li>A reusable map scene handles doors, spawns, sailing, and returns between locations.</li><li>Session state remembers defeated enemies and opened chests; documented smoke checks cover gameplay and story paths.</li></ul></div></details>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px">
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Phaser 3</span><span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">TypeScript</span><span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Vite</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Pixel art</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Hackathon</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Phaser 3</span><span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">TypeScript</span><span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Vite</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Pixel art</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Hackathon</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="https://devpost.com/software/tba-jce681" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">Devpost →</a>
 <a href="https://github.com/AlvinalphaLy/Odyssey" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">GitHub →</a>
 </div>
 </div>
-<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #FFFFFF; border-radius: 28px">
-<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: #4338CA">03 · UTA DATATHON 2025 · 1ST PLACE</span>
+<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--surface); border-radius: 28px">
+<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: var(--accent)">03 · UTA DATATHON 2025 · 1ST PLACE</span>
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">U.S. Wildfire Story Map</h3><img class="project-image" src="Wildfire.png" alt="Helicopter fighting a wildfire on a hillside" width="885" height="587" loading="lazy" decoding="async"/>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A52">A team-built ArcGIS StoryMap combining active NIFC wildfire incidents with historical comparisons and three major fire case studies. The focus is making geographic data understandable through interactive maps and a clear narrative.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">A team-built ArcGIS StoryMap combining active NIFC wildfire incidents with historical comparisons and three major fire case studies. The focus is making geographic data understandable through interactive maps and a clear narrative.</p>
 <p class="project-role"><strong>My contribution</strong> I helped clean the dataset used in the wildfire StoryMap.</p>
 <details class="project-system" aria-label="Wildfire Story Map data flow"><summary>Architecture &amp; implementation</summary><div class="architecture-content"><ol class="system-flow"><li><strong>Source data</strong><span>NIFC incidents &amp; historical fire references</span></li><li><strong>ArcGIS maps</strong><span>Geographic exploration of wildfire activity</span></li><li><strong>StoryMaps</strong><span>Maps, comparisons &amp; case-study narrative</span></li></ol><ul class="project-notes"><li>Brings active incidents and historical fire impacts into one geographic narrative.</li><li>Uses a published StoryMap rather than a custom application backend.</li></ul></div></details>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px">
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">ArcGIS</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Geospatial</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Real-time data</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">ArcGIS</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Geospatial</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Real-time data</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="https://storymaps.arcgis.com/stories/bca0833d5c27483bbdb173ca32d014bb" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">View Story Map</a>
 </div>
 </div>
-<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: #FFFFFF; border-radius: 28px">
-<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: #4338CA">04 · FULL-STACK</span>
+<div class="project-card" style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--surface); border-radius: 28px">
+<span style="font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 13px; color: var(--accent)">04 · FULL-STACK</span>
 <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">BlogIT · Blogging Platform</h3><img class="project-image" src="BlogIT-cover.png" alt="BlogIT illustrated cover with a writing canvas, fountain pen, and comment bubbles" width="1672" height="941" loading="lazy" decoding="async"/>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A4A52">I built a server-rendered publishing app with JWT cookie authentication, cover-image uploads, and comments. Express connects EJS views to MongoDB, with author relationships and file uploads handled through Mongoose and Multer.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--muted)">I built a server-rendered publishing app with JWT cookie authentication, cover-image uploads, and comments. Express connects EJS views to MongoDB, with author relationships and file uploads handled through Mongoose and Multer.</p>
 <details class="project-system" aria-label="BlogIT architecture"><summary>Architecture &amp; implementation</summary><div class="architecture-content"><ol class="system-flow"><li><strong>EJS views</strong><span>Server-rendered pages &amp; post forms</span></li><li><strong>Express</strong><span>Routes, auth middleware &amp; Multer</span></li><li><strong>Persistence</strong><span>MongoDB via Mongoose; images on disk</span></li></ol><ul class="project-notes"><li>Mongoose relationships associate posts and comments with their authors using populate.</li><li>Cover images are uploaded to disk and served through Express static assets.</li></ul></div></details>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px">
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Node.js</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">Express.js</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">MongoDB</span>
-<span style="padding: 5px 12px; border-radius: 999px; background: #F4F4F0; font-size: 13px; font-weight: 500">JWT</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Node.js</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">Express.js</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">MongoDB</span>
+<span style="padding: 5px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; font-weight: 500">JWT</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a href="https://github.com/aayushv2003/BlogIT-App" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; font-size: 15px" target="_blank">GitHub</a>
 </div>
 </div>
 </div>
-<div id="stack" style="padding: clamp(24px, 3.5vw, 36px); background: #FFFFFF; border-radius: 28px; margin-bottom: 16px">
+<div id="stack" style="padding: clamp(24px, 3.5vw, 36px); background: var(--surface); border-radius: 28px; margin-bottom: 16px">
 <h3 style="margin: 0 0 24px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Technical skills</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 28px 24px">
 <div style="flex: 1 1 220px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: #4338CA; margin-bottom: 12px">LANGUAGES</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); margin-bottom: 12px">LANGUAGES</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Python</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Java</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">C++</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">JavaScript</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">TypeScript</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">SQL</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Python</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Java</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">C++</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">JavaScript</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">TypeScript</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">SQL</span>
 </div>
 </div>
 <div style="flex: 1 1 220px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: #4338CA; margin-bottom: 12px">FRAMEWORKS &amp; LIBRARIES</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); margin-bottom: 12px">FRAMEWORKS &amp; LIBRARIES</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">React.js</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Node.js</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Express.js</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">FastAPI</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Flask</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Pandas</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">NumPy</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">scikit-learn</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">PyTorch</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">React.js</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Node.js</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Express.js</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">FastAPI</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Flask</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Pandas</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">NumPy</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">scikit-learn</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">PyTorch</span>
 </div>
 </div>
 <div style="flex: 1 1 220px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: #4338CA; margin-bottom: 12px">CLOUD &amp; DATABASES</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); margin-bottom: 12px">CLOUD &amp; DATABASES</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">AWS</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">PostgreSQL</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">MySQL</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">MongoDB</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Docker</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">AWS</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">PostgreSQL</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">MySQL</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">MongoDB</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Docker</span>
 </div>
 </div>
 <div style="flex: 1 1 220px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: #4338CA; margin-bottom: 12px">TOOLS &amp; CONCEPTS</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); margin-bottom: 12px">TOOLS &amp; CONCEPTS</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Git</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Linux</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">REST APIs</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">CI/CD</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Data Structures &amp; Algorithms</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Statistical Analysis</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Git</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Linux</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">REST APIs</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">CI/CD</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Data Structures &amp; Algorithms</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Statistical Analysis</span>
 </div>
 </div>
 <div style="flex: 1 1 220px; min-width: 0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: #4338CA; margin-bottom: 12px">AI TOOLS</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em; font-weight: 600; color: var(--accent); margin-bottom: 12px">AI TOOLS</div>
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">ChatGPT</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">Claude</span>
-<span style="padding: 7px 14px; border-radius: 999px; background: #F4F4F0; font-size: 14px; font-weight: 500">OpenAI Codex</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">ChatGPT</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">Claude</span>
+<span style="padding: 7px 14px; border-radius: 999px; background: var(--surface-muted); font-size: 14px; font-weight: 500">OpenAI Codex</span>
 </div>
 </div>
 </div>
 </div>
 <!-- EXPERIENCE + EDUCATION / ACHIEVEMENTS -->
 <h2 class="section-title">Professional experience</h2><div id="experience" style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px">
-<div style="flex: 2 1 520px; min-width: 0; padding: clamp(24px, 3.5vw, 36px); background: #FFFFFF; border-radius: 28px">
+<div style="flex: 2 1 520px; min-width: 0; padding: clamp(24px, 3.5vw, 36px); background: var(--surface); border-radius: 28px">
 <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Experience</h3>
 <div class="timeline" style="display: flex; flex-direction: column">
-<div style="padding: 22px 0; border-top: 1px solid #E6E6E0">
+<div style="padding: 22px 0; border-top: 1px solid var(--border)">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px">
 <div style="font-weight: 700; font-size: 18px">Graduate Research Volunteer</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: #4338CA">AUG 2025 – PRESENT</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent)">AUG 2025 – PRESENT</div>
 </div>
-<div style="margin-top: 4px; font-size: 15px; color: #4A4A52">University of Texas at Arlington · Arlington, TX</div>
-<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: #2B2B31">
+<div style="margin-top: 4px; font-size: 15px; color: var(--muted)">University of Texas at Arlington · Arlington, TX</div>
+<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: var(--muted)">
 <li>Built Python data pipelines (Pandas, NumPy, xarray) to analyze 45 years of precipitation records across 61 geographic nodes.</li>
 <li>Automated rainfall-event detection, feature engineering and data validation across 16,000+ daily observations per node, cutting manual effort and improving reproducibility.</li>
 </ul>
 </div>
-<div style="padding: 22px 0; border-top: 1px solid #E6E6E0">
+<div style="padding: 22px 0; border-top: 1px solid var(--border)">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px">
 <div style="font-weight: 700; font-size: 18px">Data Science Intern</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: #4338CA">SEP 2023 – OCT 2023</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent)">SEP 2023 – OCT 2023</div>
 </div>
-<div style="margin-top: 4px; font-size: 15px; color: #4A4A52">CodeClause · Pune, India</div>
-<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: #2B2B31">
+<div style="margin-top: 4px; font-size: 15px; color: var(--muted)">CodeClause · Pune, India</div>
+<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: var(--muted)">
 <li>Developed a diabetes prediction model with Python, scikit-learn and logistic regression, reaching 85% classification accuracy.</li>
 <li>Processed 100+ text samples with NLP preprocessing and tokenization, and built 5 interactive Power BI dashboards for stakeholders.</li>
 </ul>
 </div>
-<div style="padding: 22px 0 0; border-top: 1px solid #E6E6E0">
+<div style="padding: 22px 0 0; border-top: 1px solid var(--border)">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px">
 <div style="font-weight: 700; font-size: 18px">Software Engineer Intern</div>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: #4338CA">DEC 2022 – FEB 2023</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent)">DEC 2022 – FEB 2023</div>
 </div>
-<div style="margin-top: 4px; font-size: 15px; color: #4A4A52">Sahu Technologies · Mumbai, India</div>
-<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: #2B2B31">
+<div style="margin-top: 4px; font-size: 15px; color: var(--muted)">Sahu Technologies · Mumbai, India</div>
+<ul style="margin: 12px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.65; color: var(--muted)">
 <li>Developed 10+ RESTful API endpoints with Node.js, Express.js and MongoDB.</li>
 <li>Contributed to a retrieval-augmented generation (RAG) prototype with Python and LangChain, covering PDF text extraction and configurable chunking.</li>
 <li>Deployed 4 web applications on AWS Elastic Beanstalk with Amazon CloudWatch monitoring.</li>
@@ -330,27 +347,27 @@ a:hover{opacity:0.72}
 </div>
 </div>
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<div style="padding: clamp(24px, 3.5vw, 32px); background: #FFFFFF; border-radius: 28px">
+<div style="padding: clamp(24px, 3.5vw, 32px); background: var(--surface); border-radius: 28px">
 <h3 style="margin: 0 0 16px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Education</h3>
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: #4338CA">AUG 2024 – MAY 2026</div>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent)">AUG 2024 – MAY 2026</div>
 <div style="margin-top: 6px; font-weight: 700; font-size: 17px">M.S. in Computer Science</div>
-<div style="margin-top: 2px; font-size: 15px; color: #4A4A52">University of Texas at Arlington</div>
-<div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #E6E6E0">
-<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: #4338CA">JUL 2020 – JUN 2024</div>
+<div style="margin-top: 2px; font-size: 15px; color: var(--muted)">University of Texas at Arlington</div>
+<div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border)">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600; color: var(--accent)">JUL 2020 – JUN 2024</div>
 <div style="margin-top: 6px; font-weight: 700; font-size: 17px">Bachelor of Engineering</div>
-<div style="margin-top: 2px; font-size: 15px; color: #4A4A52">University of Mumbai</div>
+<div style="margin-top: 2px; font-size: 15px; color: var(--muted)">University of Mumbai</div>
 </div>
 </div>
-<div style="flex: 1; padding: clamp(24px, 3.5vw, 32px); background: #FFFFFF; border-radius: 28px">
+<div style="flex: 1; padding: clamp(24px, 3.5vw, 32px); background: var(--surface); border-radius: 28px">
 <h3 style="margin: 0 0 8px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.01em">Achievements</h3>
 <div style="display: flex; flex-direction: column">
-<div style="padding: 14px 0; border-top: 1px solid #E6E6E0"><div style="font-weight: 700; font-size: 16px">1st Place · UTA Datathon 2025</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: #4A4A52">ArcGIS Story Map integrating real-time environmental data and geospatial analytics.</div><a class="achievement-link" href="https://storymaps.arcgis.com/stories/bca0833d5c27483bbdb173ca32d014bb" target="_blank" rel="noopener noreferrer" aria-label="View UTA Datathon Story Map project">View project</a></div>
-<div style="padding: 14px 0; border-top: 1px solid #E6E6E0"><div style="font-weight: 700; font-size: 16px">Honorable Mention · HackUTD 2026</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: #4A4A52">PNC track, for Nessotron Bank.</div><a class="achievement-link" href="https://devpost.com/software/tba-z4kd2y" target="_blank" rel="noopener noreferrer" aria-label="View Nessotron Bank project on Devpost">View project</a></div>
-<div style="padding: 14px 0 0; border-top: 1px solid #E6E6E0"><div style="font-weight: 700; font-size: 16px">3rd Place · TxDOT Environmental Conference 2026</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: #4A4A52">Recognized for research on extreme precipitation patterns across Texas.</div><a class="achievement-link" href="https://lnkd.in/p/eSBD9kk2" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn post about the TxDOT Environmental Conference award">View post</a></div>
+<div style="padding: 14px 0; border-top: 1px solid var(--border)"><div style="font-weight: 700; font-size: 16px">1st Place · UTA Datathon 2025</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--muted)">ArcGIS Story Map integrating real-time environmental data and geospatial analytics.</div><a class="achievement-link" href="https://storymaps.arcgis.com/stories/bca0833d5c27483bbdb173ca32d014bb" target="_blank" rel="noopener noreferrer" aria-label="View UTA Datathon Story Map project">View project</a></div>
+<div style="padding: 14px 0; border-top: 1px solid var(--border)"><div style="font-weight: 700; font-size: 16px">Honorable Mention · HackUTD 2026</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--muted)">PNC track, for Nessotron Bank.</div><a class="achievement-link" href="https://devpost.com/software/tba-z4kd2y" target="_blank" rel="noopener noreferrer" aria-label="View Nessotron Bank project on Devpost">View project</a></div>
+<div style="padding: 14px 0 0; border-top: 1px solid var(--border)"><div style="font-weight: 700; font-size: 16px">3rd Place · TxDOT Environmental Conference 2026</div><div style="margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--muted)">Recognized for research on extreme precipitation patterns across Texas.</div><a class="achievement-link" href="https://lnkd.in/p/eSBD9kk2" target="_blank" rel="noopener noreferrer" aria-label="View LinkedIn post about the TxDOT Environmental Conference award">View post</a></div>
 </div>
 </div>
 </div>
-</div><section id="research" style="margin-bottom:16px"><h2 class="section-title">Research</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><article style="flex:1 1 340px;background:white;border-radius:28px;padding:32px"><small style="color:#4338ca;font-weight:600">EXTREME PRECIPITATION · UTA</small><h3>Event Coincidence Analysis</h3><p style="line-height:1.65;color:#4A4A52">Analyzing 45 years of precipitation across 61 Texas locations using Python, event coincidence analysis and geospatial visualization. Manuscript in preparation.</p></article><article style="flex:1 1 340px;background:white;border-radius:28px;padding:32px"><small style="color:#4338ca;font-weight:600">ONGOING RESEARCH · UTA</small><h3>Quantum machine learning for helium prospectivity</h3><p style="line-height:1.65;color:#4A4A52">Investigating fidelity and projected quantum kernels for predicting helium concentrations using USGS well data, with classical kernels as a comparison.</p></article></div></section>
+</div><section id="research" style="margin-bottom:16px"><h2 class="section-title">Research</h2><div style="display:flex;flex-wrap:wrap;gap:16px"><article style="flex:1 1 340px;background:var(--surface);border-radius:28px;padding:32px"><small style="color:var(--accent);font-weight:600">EXTREME PRECIPITATION · UTA</small><h3>Event Coincidence Analysis</h3><p style="line-height:1.65;color:var(--muted)">Analyzing 45 years of precipitation across 61 Texas locations using Python, event coincidence analysis and geospatial visualization. Manuscript in preparation.</p></article><article style="flex:1 1 340px;background:var(--surface);border-radius:28px;padding:32px"><small style="color:var(--accent);font-weight:600">ONGOING RESEARCH · UTA</small><h3>Quantum machine learning for helium prospectivity</h3><p style="line-height:1.65;color:var(--muted)">Investigating fidelity and projected quantum kernels for predicting helium concentrations using USGS well data, with classical kernels as a comparison.</p></article></div></section>
 <!-- STACK -->
 
 <!-- CONTACT -->
@@ -359,7 +376,7 @@ a:hover{opacity:0.72}
 <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.02; letter-spacing: -0.03em">Let's build something together.</h2>
 </div>
 <div class="contact-links" style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="mailto:ayushvm2703@gmail.com" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #FFFFFF; color: #111114; font-weight: 600">ayushvm2703@gmail.com</a>
+<a href="mailto:ayushvm2703@gmail.com" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: var(--surface); color: var(--text); font-weight: 600">ayushvm2703@gmail.com</a>
 <div class="profile-links" style="width:100%"><a href="https://github.com/aayushv2003" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/ayush-verma-2003av/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
 
 
@@ -373,7 +390,7 @@ a:hover{opacity:0.72}
 <label>Message<textarea maxlength="3000" name="message" required="" rows="3"></textarea></label>
 <button type="submit">Send message</button>
 </form></div>
-<div style="padding: 28px 4px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 14px; color: #4A4A52">
+<div style="padding: 28px 4px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 14px; color: var(--muted)">
 <span>© 2026 Ayush Verma</span>
 <span>Arlington, TX</span>
 </div>
