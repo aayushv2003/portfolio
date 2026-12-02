@@ -98,7 +98,7 @@ a:hover{opacity:0.72}
 <p style="margin: 0; max-width: 620px; font-size: 19px; line-height: 1.6; color: #4A4A52">I'm Ayush, a software engineer with a master's in Computer Science from UT Arlington. I build backend services, AI applications, and data pipelines that turn ideas into working products.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#work" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #111114; color: #F4F4F0; font-weight: 600; font-size: 16px">See my work</a>
-<a href="Ayush_Verma_Resume.pdf" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #FFFFFF; font-weight: 600; font-size: 16px">Download resume</a>
+<a href="Ayush_Verma_Resume.pdf" download="Ayush_Verma_Resume.pdf" style="min-height: 52px; display: inline-flex; align-items: center; padding: 0 28px; border-radius: 999px; background: #FFFFFF; font-weight: 600; font-size: 16px">Download resume</a>
 </div>
 <div class="profile-links" aria-label="Professional profiles">
 <a href="https://github.com/aayushv2003" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -147,6 +147,9 @@ a:hover{opacity:0.72}
 <a href="https://github.com/aayushv2003/ApplyMate" target="_blank" rel="noopener noreferrer" style="min-height: 44px; display: inline-flex; align-items: center">GitHub</a>
 </div>
 </div>
+<figure style="flex:1 1 380px;min-width:0;margin:0;align-self:center">
+<img class="project-image" src="applymate-cover.png" alt="ApplyMate AI illustrated cover showing resume matching, application writing, and job tracking" width="1672" height="941" loading="lazy" decoding="async"/>
+</figure>
 <details class="app-architecture" aria-label="ApplyMate AI architecture: Streamlit communicates with FastAPI, which connects to OpenAI and SQLite through SQLAlchemy"><summary>Architecture &amp; implementation</summary><div class="architecture-content">
 <p class="architecture-caption">From resume input to AI-powered assistance.</p><ul class="featured-notes"><li>Extracts resume text with pypdf before sending JSON requests to the backend.</li><li>Separates AI generation from job persistence, with Pydantic request models and SQLAlchemy database sessions.</li><li>Supports cover letters, follow-up emails, saved-job analysis, and application status updates.</li></ul>
 <div class="architecture-node"><strong>Streamlit + pypdf</strong><small>PDF text extraction &amp; job description input</small></div>
